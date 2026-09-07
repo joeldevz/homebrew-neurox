@@ -5,21 +5,21 @@
 class Skynex < Formula
   desc "AI agent skills installer for OpenCode and Claude Code"
   homepage "https://github.com/joeldevz/skynex"
-  version "2.1.3"
+  version "2.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/joeldevz/skynex/releases/download/v2.1.3/skynex_2.1.3_darwin_amd64.tar.gz"
-      sha256 "89398c5ad113a815b66fe8ac98f5ea62f87b033394e2b8c96ba766d6b40e76db"
+      url "https://github.com/joeldevz/skynex/releases/download/v2.2.0/skynex_2.2.0_darwin_amd64.tar.gz"
+      sha256 "0569f4e9350f9cff7047b919213cdc1df025ab9b1e958bf3956d09ed0a00b30c"
 
       def install
         bin.install "skynex"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/joeldevz/skynex/releases/download/v2.1.3/skynex_2.1.3_darwin_arm64.tar.gz"
-      sha256 "fe41bdefc407eaaa0bbcb428c4604c1eb302176e46249467897f7c4880c19ad5"
+      url "https://github.com/joeldevz/skynex/releases/download/v2.2.0/skynex_2.2.0_darwin_arm64.tar.gz"
+      sha256 "8ed4b5bf2b33f3fea1b64747262392c55cd5c6f0d94b455958419ba0dc9c0b90"
 
       def install
         bin.install "skynex"
@@ -30,8 +30,8 @@ class Skynex < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/joeldevz/skynex/releases/download/v2.1.3/skynex_2.1.3_linux_amd64.tar.gz"
-        sha256 "d847526801d62c5894d05b15894ddbe7903fc0e60ee72678a6e12727528e1ca3"
+        url "https://github.com/joeldevz/skynex/releases/download/v2.2.0/skynex_2.2.0_linux_amd64.tar.gz"
+        sha256 "c83caedc2905330b35f98c9c1afdcab665595f8c871f93a3cc81f7de5d127ac0"
 
         def install
           bin.install "skynex"
@@ -40,8 +40,8 @@ class Skynex < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/joeldevz/skynex/releases/download/v2.1.3/skynex_2.1.3_linux_arm64.tar.gz"
-        sha256 "a7f73f238a9177569a8873b1db402dcd2997ae7acea10c4cb242fc0112719051"
+        url "https://github.com/joeldevz/skynex/releases/download/v2.2.0/skynex_2.2.0_linux_arm64.tar.gz"
+        sha256 "b2fb1d15ba4ce57f4515f908683e22fced230179e77088bb7147720670333fea"
 
         def install
           bin.install "skynex"
